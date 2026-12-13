@@ -15,7 +15,7 @@ Write-Host "============================================" -ForegroundColor Cyan
 Write-Host ""
 
 $PluginDir = Join-Path $env:USERPROFILE ".gemini\config\plugins\antigravity-m3"
-$RepoUrl = "https://github.com/webdotpulse/material-design-3-ui-skill"
+$RepoUrl = "https://github.com/webdotpulse/Antigravity-m3"
 $RepoTag = if ($env:AGY_M3_TAG) { $env:AGY_M3_TAG } else { 'v2.0.0' }
 
 $LocalRoot = $null

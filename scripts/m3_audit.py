@@ -968,7 +968,7 @@ def format_sarif(result: dict[str, Any], tool_version: str = "2.0.0") -> str:
                 "tool": {
                     "driver": {
                         "name": "Antigravity M3 Static Auditor",
-                        "informationUri": "https://github.com/webdotpulse/material-design-3-ui-skill",
+                        "informationUri": "https://github.com/webdotpulse/Antigravity-m3",
                         "version": tool_version,
                         "rules": rules_payload,
                     }

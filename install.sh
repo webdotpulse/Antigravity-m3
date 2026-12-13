@@ -31,7 +31,7 @@ main() {
     done
 
     PLUGIN_DIR="${HOME}/.gemini/config/plugins/antigravity-m3"
-    REPO_URL="https://github.com/webdotpulse/material-design-3-ui-skill"
+    REPO_URL="https://github.com/webdotpulse/Antigravity-m3"
     # Pinned to the release tag matching plugin.json (verified by tests/validate_plugin.py).
     # Override for branch installs: AGY_M3_TAG=main bash install.sh
     REPO_TAG="${AGY_M3_TAG:-v2.0.0}"

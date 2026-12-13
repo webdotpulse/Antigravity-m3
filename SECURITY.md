@@ -13,6 +13,6 @@
 
 If you discover a security issue (such as unsafe shell quoting in installers, path-handling flaws in `scripts/`, or prompt-injection bypasses in plugin instructions), please report it privately via GitHub Security Advisories at:
 
-`https://github.com/webdotpulse/material-design-3-ui-skill/security/advisories/new`
+`https://github.com/webdotpulse/Antigravity-m3/security/advisories/new`
 
 Please include reproduction steps and affected file paths. Do not post exploit details in public issues before a fix is available.

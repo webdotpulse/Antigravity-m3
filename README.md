@@ -59,25 +59,25 @@ User goal -> Information architecture -> Hierarchy -> Adaptive layout -> Semanti
 **Linux & macOS:**
 
 ```bash
-git clone --depth 1 https://github.com/webdotpulse/material-design-3-ui-skill.git
-bash material-design-3-ui-skill/install.sh
+git clone --depth 1 https://github.com/webdotpulse/Antigravity-m3.git
+bash Antigravity-m3/install.sh
 ```
 
 **Windows (PowerShell):**
 
 ```powershell
-git clone --depth 1 https://github.com/webdotpulse/material-design-3-ui-skill.git
-powershell -ExecutionPolicy Bypass -File material-design-3-ui-skill\install.ps1
+git clone --depth 1 https://github.com/webdotpulse/Antigravity-m3.git
+powershell -ExecutionPolicy Bypass -File Antigravity-m3\install.ps1
 ```
 
 **One-line remote install** (once tag `v2.0.0` is published; override with `AGY_M3_TAG=main` for branch HEAD):
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/webdotpulse/material-design-3-ui-skill/main/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/webdotpulse/Antigravity-m3/main/install.sh | bash
 ```
 
 ```powershell
-irm https://raw.githubusercontent.com/webdotpulse/material-design-3-ui-skill/main/install.ps1 | iex
+irm https://raw.githubusercontent.com/webdotpulse/Antigravity-m3/main/install.ps1 | iex
 ```
 
 **Contributor symlink mode (local clone):**
@@ -95,7 +95,7 @@ This installs the plugin bundle into `~/.gemini/config/plugins/antigravity-m3`, 
 ### Option 2: Install via Antigravity CLI (`agy`)
 
 ```bash
-agy plugin install /path/to/material-design-3-ui-skill
+agy plugin install /path/to/Antigravity-m3
 ~/.gemini/config/plugins/antigravity-m3/scripts/agy-m3 doctor
 ```
 

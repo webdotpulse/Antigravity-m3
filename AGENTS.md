@@ -9,7 +9,7 @@ It bundles **7 sub-skills** (1 orchestrator + 6 workflows), **4 specialist sub-a
 ## Repository Structure
 
 ```text
-material-design-3-ui-skill/
+Antigravity-m3/
   plugin.json                          # Native Google Antigravity plugin manifest (v2.0.0)
   AGENTS.md                            # Repository contributor instructions (this file)
   CITATION.cff                         # Citation metadata

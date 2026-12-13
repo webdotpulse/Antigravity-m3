@@ -8,8 +8,8 @@
     "name": "webdotpulse",
     "url": "https://github.com/webdotpulse"
   },
-  "homepage": "https://github.com/webdotpulse/material-design-3-ui-skill",
-  "repository": "https://github.com/webdotpulse/material-design-3-ui-skill",
+  "homepage": "https://github.com/webdotpulse/Antigravity-m3",
+  "repository": "https://github.com/webdotpulse/Antigravity-m3",
   "suggestedPrompts": [
     "Design an adaptive Material Design 3 screen with semantic tokens and spring motion using /m3 design",
     "Audit this Compose or Web UI for fake-Material anti-patterns, M2 leakage, and accessibility blockers with /m3 audit",
