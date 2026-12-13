@@ -16,11 +16,11 @@
 - [ ] Motion
 - [ ] Material 3 Expressive
 - [ ] Platform implementation guidance
-- [ ] Documentation / repository maintenance
+- [ ] Antigravity plugin architecture / tooling / documentation
 
 ## Agent behavior impact
 
-<!-- Describe how an AI designer/coding agent should behave differently after this change. Write "None" for repository-only changes. -->
+<!-- Describe how an Antigravity agent or sub-agent should behave differently after this change. Write "None" for repository-only changes. -->
 
 ## Official references
 
@@ -31,12 +31,10 @@
 ## Validation
 
 - [ ] I checked the change against current official guidance.
-- [ ] I checked `SKILL.md` for contradictory rules.
+- [ ] I checked `skills/`, `agents/`, and `rules/AGENTS.md` for contradictory rules.
 - [ ] I did not silently introduce Material 2 guidance as Material 3.
 - [ ] Accessibility requirements are preserved.
 - [ ] Version-sensitive API claims are clearly identified.
-- [ ] Markdown and links have been reviewed.
+- [ ] `python3 tests/validate_plugin.py` and `agy plugin validate .` pass.
 
 ## Screenshots / examples
-
-<!-- Optional. Add before/after examples when they make the rule change easier to understand. -->

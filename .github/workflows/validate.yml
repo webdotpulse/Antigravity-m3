@@ -1,4 +1,4 @@
-name: Validate skill
+name: Validate plugin
 
 on:
   push:
@@ -10,21 +10,68 @@ permissions:
   contents: read
 
 jobs:
-  validate:
+  validate-unix:
+    name: Unix (Python ${{ matrix.python-version }})
     runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.10", "3.12"]
     steps:
       - name: Checkout
         uses: actions/checkout@v4
 
-      - name: Set up Python
+      - name: Set up Python ${{ matrix.python-version }}
         uses: actions/setup-python@v5
         with:
-          python-version: "3.x"
+          python-version: ${{ matrix.python-version }}
 
-      - name: Validate skill package
-        run: python tests/validate_skill.py
+      - name: Validate Antigravity M3 plugin bundle, fixtures & CLI tests
+        run: python3 tests/validate_plugin.py
 
-      - name: Syntax-check Bash scripts
+      - name: Verify zero-dependency CLI health & smoke tests
+        run: |
+          ./scripts/agy-m3 doctor
+          ./scripts/agy-m3 contrast --fg "#FFFFFF" --bg "#006874" --level aa
+          ./scripts/agy-m3 tokens --seed "#006874" --variant expressive --format dtcg > /dev/null
+          ./scripts/agy-m3 preview --seed "#006874" > /dev/null
+          ./scripts/agy-m3 audit tests/fixtures/compose_good --format sarif > /dev/null
+
+      - name: Syntax-check POSIX scripts
         run: |
           bash -n install.sh
           bash -n uninstall.sh
+          bash -n scripts/agy-m3
+
+  validate-windows:
+    name: Windows (PowerShell + agy-m3.cmd)
+    runs-on: windows-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Validate Antigravity M3 plugin bundle, fixtures & CLI tests
+        run: python tests/validate_plugin.py
+
+      - name: Verify Windows batch CLI launcher
+        shell: cmd
+        run: |
+          scripts\agy-m3.cmd doctor
+          scripts\agy-m3.cmd contrast --fg "#FFFFFF" --bg "#006874" --level aa
+          scripts\agy-m3.cmd audit tests\fixtures\web_good --format json > NUL
+
+      - name: Parse-check PowerShell installers
+        shell: pwsh
+        run: |
+          foreach ($file in @('install.ps1', 'uninstall.ps1')) {
+            $errors = $null
+            [void][System.Management.Automation.Language.Parser]::ParseFile((Resolve-Path $file), [ref]$null, [ref]$errors)
+            if ($errors.Count -gt 0) {
+              throw "PowerShell syntax error in ${file}: $($errors -join '; ')"
+            }
+          }

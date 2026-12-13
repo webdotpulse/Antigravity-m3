@@ -7,13 +7,13 @@ labels:
 body:
 - type: markdown
   attributes:
-    value: Use this form when `SKILL.md` contains outdated, inaccurate, ambiguous, or conflicting Material 3 guidance.
+    value: Use this form when a skill (`skills/m3*/SKILL.md`), reference (`skills/m3/references/*.md`), sub-agent (`agents/m3-*.md`), or rule (`rules/AGENTS.md`) contains outdated, inaccurate, ambiguous, or conflicting Material 3 guidance.
 - type: textarea
   id: rule
   attributes:
     label: Current rule or section
-    description: Quote the shortest relevant part of SKILL.md or name the section.
-    placeholder: 'Example: Component selection → Navigation'
+    description: Name the file and quote the shortest relevant section.
+    placeholder: 'Example: skills/m3/references/navigation.md -> Separate destinations from actions'
   validations:
     required: true
 - type: textarea
@@ -38,12 +38,3 @@ body:
     description: Optional replacement wording or rule.
   validations:
     required: false
-- type: checkboxes
-  id: checks
-  attributes:
-    label: Checklist
-    options:
-    - label: The linked source is official Google/Material/Android guidance.
-      required: true
-    - label: I checked that the issue is about Material 3 rather than Material 2.
-      required: true

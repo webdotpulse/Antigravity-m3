@@ -1,0 +1,19 @@
+@use "@material/mdc-button";
+@use "@angular/material" as mat;
+
+$legacy: mat.define-light-theme(());
+
+:root {
+  --md-ref-p40: #EEEEEE;
+  --md-ref-p100: #FFFFFF;
+  --md-sys-color-primary: var(--md-ref-p40);
+  --md-sys-color-on-primary: var(--md-ref-p100);
+}
+
+.action-btn:focus {
+  outline: none;
+}
+
+.card {
+  transition: transform 200ms ease;
+}

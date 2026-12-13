@@ -1,0 +1,18 @@
+{
+  "name": "antigravity-m3",
+  "displayName": "Antigravity M3",
+  "version": "2.0.0",
+  "description": "Material Design 3 (M3), Material You, and Material 3 Expressive UI/UX plugin for Google Antigravity. 7 sub-skills (1 orchestrator + 6 workflows), 4 specialist sub-agents, 16 progressive-disclosure references, and a zero-dependency Python CLI cover semantic tokens (7 formats + HTML preview), WCAG contrast, SARIF/MD Compose/Wear/Web/Angular/Flutter linting, migration, adaptive layouts, and handoff.",
+  "logo": "assets/logo.svg",
+  "author": {
+    "name": "webdotpulse",
+    "url": "https://github.com/webdotpulse"
+  },
+  "homepage": "https://github.com/webdotpulse/material-design-3-ui-skill",
+  "repository": "https://github.com/webdotpulse/material-design-3-ui-skill",
+  "suggestedPrompts": [
+    "Design an adaptive Material Design 3 screen with semantic tokens and spring motion using /m3 design",
+    "Audit this Compose or Web UI for fake-Material anti-patterns, M2 leakage, and accessibility blockers with /m3 audit",
+    "Generate contrast-verified M3 light, dark, and high-contrast semantic tokens with /m3 tokens"
+  ]
+}

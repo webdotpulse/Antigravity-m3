@@ -1,0 +1,7 @@
+{
+  "name": "bad-m3-web",
+  "dependencies": {
+    "material-components-web": "^14.0.0",
+    "@angular/material": "^19.0.0"
+  }
+}

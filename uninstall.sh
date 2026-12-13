@@ -1,25 +1,21 @@
 #!/usr/bin/env bash
+# Antigravity M3 uninstaller (Unix / macOS / Linux)
+# Removes the installed Google Antigravity plugin bundle (~/.gemini/config/plugins/antigravity-m3).
 set -euo pipefail
 
-SKILL_ID="material-design-3-ui"
-HOME_DIR="${HOME:?HOME is not set}"
-OPENCLAW_ROOT="${OPENCLAW_STATE_DIR:-${HOME_DIR}/.openclaw}"
+PLUGIN_DIR="${HOME}/.gemini/config/plugins/antigravity-m3"
 
-DESTS=(
-  "${HOME_DIR}/.claude/skills/${SKILL_ID}"
-  "${HOME_DIR}/.agents/skills/${SKILL_ID}"
-  "${HOME_DIR}/.gemini/config/skills/${SKILL_ID}"
-  "${HOME_DIR}/.kiro/skills/${SKILL_ID}"
-  "${HOME_DIR}/.config/opencode/skills/${SKILL_ID}"
-  "${HOME_DIR}/.hermes/skills/${SKILL_ID}"
-  "${OPENCLAW_ROOT}/skills/${SKILL_ID}"
-)
+main() {
+    echo "-> Uninstalling Antigravity M3..."
 
-echo "Removing Material Design 3 UI Skill..."
-for dest in "${DESTS[@]}"; do
-  if [[ -e "$dest" || -L "$dest" ]]; then
-    rm -rf "$dest"
-    echo "  removed $dest"
-  fi
-done
-echo "Done."
+    if [ ! -e "${PLUGIN_DIR}" ] && [ ! -L "${PLUGIN_DIR}" ]; then
+        echo "  Nothing to remove. Antigravity M3 is not installed at ${PLUGIN_DIR}."
+        return 0
+    fi
+
+    rm -rf -- "${PLUGIN_DIR}"
+    echo "  Removed: ${PLUGIN_DIR}"
+    echo "+ Antigravity M3 uninstalled."
+}
+
+main "$@"

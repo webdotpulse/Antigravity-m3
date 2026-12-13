@@ -1,0 +1,4 @@
+name: flutter_bad_fixture
+dependencies:
+  flutter:
+    sdk: flutter

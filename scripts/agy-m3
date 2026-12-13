@@ -1,0 +1,26 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+# Antigravity M3 managed runtime launcher (zero external Python dependencies).
+SCRIPT_DIR="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)"
+
+find_python() {
+    local candidate
+    if [ -n "${AGY_M3_PYTHON:-}" ]; then
+        printf '%s\n' "${AGY_M3_PYTHON}"
+        return 0
+    fi
+    for candidate in python3 python; do
+        if command -v "${candidate}" >/dev/null 2>&1; then
+            if "${candidate}" -c "import sys; raise SystemExit(0 if sys.version_info >= (3, 10) else 1)" >/dev/null 2>&1; then
+                printf '%s\n' "${candidate}"
+                return 0
+            fi
+        fi
+    done
+    echo "error: Antigravity M3 requires Python 3.10+ on PATH (or set AGY_M3_PYTHON)." >&2
+    return 1
+}
+
+PYTHON_BIN="$(find_python)"
+exec "${PYTHON_BIN}" -B "${SCRIPT_DIR}/m3_cli.py" "$@"

@@ -1,0 +1,2 @@
+# Ignore legacy archive fixture during static M3 audit
+legacy_ignored.css

@@ -1,0 +1,17 @@
+/* Split light token sheet (dark parity lives in tokens-dark.css) */
+:root {
+  --md-ref-p40: #006874;
+  --md-ref-p100: #FFFFFF;
+  --md-sys-color-primary: var(--md-ref-p40);
+  --md-sys-color-on-primary: var(--md-ref-p100);
+  --md-sys-color-surface: #F7FAFA;
+  --md-sys-color-on-surface: #171D1E;
+}
+
+.action-btn {
+  transition: background-color 150ms ease;
+}
+
+.action-btn:focus-visible {
+  outline: 2px solid var(--md-sys-color-primary);
+}

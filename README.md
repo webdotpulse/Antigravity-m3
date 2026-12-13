@@ -1,611 +1,246 @@
-<div align="center">
+<p align="center">
+  <img src="assets/logo.svg" width="96" height="96" alt="Antigravity M3 logo" />
+</p>
 
-# Material Design 3 UI/UX Skill
+<h1 align="center">Antigravity M3</h1>
 
-### Design the system. Not just the screenshot.
+<p align="center">
+  <b>Native Material Design 3 (M3), Material You &amp; Material 3 Expressive UI/UX plugin for Google Antigravity.</b><br />
+  7 sub-skills, 4 specialist sub-agents, 16 progressive-disclosure references, scoped plugin rules, and a zero-dependency Python CLI for deterministic WCAG contrast, multi-target semantic tokens, offline HTML token previews, and static Compose/Wear/Web/Angular/Flutter M3 linting.
+</p>
 
-A reusable **Agent Skill** that helps AI design and coding agents create, review, and implement interfaces using **Material Design 3**, **Material You**, and optional **Material 3 Expressive** principles.
+<p align="center">
+  <a href="https://m3.material.io/"><img src="https://img.shields.io/badge/Material_Design-3_Expressive-6750A4?style=flat-square&logo=materialdesign&logoColor=white" alt="Material Design 3 Expressive" /></a>
+  <a href="CHANGELOG.md"><img src="https://img.shields.io/badge/plugin-v2.0.0-1f6feb?style=flat-square" alt="Plugin Version v2.0.0" /></a>
+  <a href="plugin.json"><img src="https://img.shields.io/badge/Google_Antigravity-Native_Plugin-4F378B?style=flat-square" alt="Google Antigravity Native Plugin" /></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-0f9d58?style=flat-square" alt="MIT License" /></a>
+</p>
 
-[![Material Design 3](https://img.shields.io/badge/Material_Design-3-6750A4?style=flat-square&logo=materialdesign&logoColor=white)](https://m3.material.io/) [![Skill Version](https://img.shields.io/badge/skill-v1.1.1-1f6feb?style=flat-square)](CHANGELOG.md) [![Supported Agents](https://img.shields.io/badge/agents-7-0f9d58?style=flat-square)](#supported-agents) [![GitHub stars](https://img.shields.io/github/stars/skydashnet/material-design-3-ui-skill?style=flat-square&logo=github&label=stars)](https://github.com/skydashnet/material-design-3-ui-skill/stargazers) [![GitHub forks](https://img.shields.io/github/forks/skydashnet/material-design-3-ui-skill?style=flat-square&logo=github&label=forks)](https://github.com/skydashnet/material-design-3-ui-skill/forks) [![License](https://img.shields.io/github/license/skydashnet/material-design-3-ui-skill?style=flat-square&label=license)](LICENSE)
+---
 
-**Claude Code · OpenAI Codex · Google Antigravity · Kiro · OpenCode · Hermes Agent · OpenClaw**
+**Antigravity M3** (`antigravity-m3`) brings a complete **2026 Material Design 3 & M3 Expressive decision system** natively into **Google Antigravity** alongside [Antigravity UI](https://github.com/webdotpulse/Antigravity-ui), [Antigravity Security](https://github.com/webdotpulse/Antigravity-security), and [Antigravity SEO](https://github.com/webdotpulse/Antigravity-seo).
 
-</div>
+Create interfaces that **behave like Material Design 3**—not interfaces that merely look rounded or "Google-like."
 
-------------------------------------------------------------------------
-
-## Quick install
-
-**macOS / Linux**
-
-``` bash
-curl -fsSL https://raw.githubusercontent.com/skydashnet/material-design-3-ui-skill/main/install.sh | bash
+```text
+User goal -> Information architecture -> Hierarchy -> Adaptive layout -> Semantic tokens -> Components -> States & interaction -> Spring motion -> Accessibility -> Visual expression
 ```
 
-**Windows PowerShell**
-
-``` powershell
-irm https://raw.githubusercontent.com/skydashnet/material-design-3-ui-skill/main/install.ps1 | iex
-```
-
-> The installer distributes the same portable skill package to the supported global agent locations. It does **not** install, authenticate, configure, or launch any AI agent.
-
-------------------------------------------------------------------------
-
-## What this skill changes
-
-| Without a design skill             | With `material-design-3-ui`                         |
-|------------------------------------|-----------------------------------------------------|
-| “Make it look Material”            | Start from user goal, hierarchy, and semantics      |
-| Rounded cards everywhere           | Use containment only when it has a purpose          |
-| Components chosen by appearance    | Components chosen by behavior                       |
-| Random hex values                  | Semantic Material color roles and tokens            |
-| Mobile UI stretched to desktop     | Adaptive structure for the available window         |
-| Accessibility checked at the end   | Accessibility treated as a release requirement      |
-| “Expressive” means more decoration | Expression used selectively to strengthen hierarchy |
-
-This is not a collection of pretty defaults. It is a **decision system for AI agents**.
-
-------------------------------------------------------------------------
+---
 
 ## Highlights
 
-- **Progressive disclosure** — a compact `SKILL.md` routes agents to 13 focused references only when needed.
-- **Semantic component rules** — buttons, FABs, chips, navigation, forms, feedback, surfaces, and more are selected by purpose.
-- **Adaptive by design** — compact through extra-large windows, multi-pane layouts, foldables, resizable windows, and edge-to-edge behavior.
-- **Accessibility-first** — contrast, touch targets, focus, keyboard, semantics, text scaling, localization, and reduced motion.
-- **M3 Expressive with restraint** — color, shape, size, motion, containment, and typography are used intentionally.
-- **Cross-agent distribution** — one package for 7 supported AI agents on Windows, macOS, and Linux.
-- **Regression checks** — static validation plus behavioral evaluation cases help prevent rule regressions.
+- **Native Google Antigravity Plugin (`antigravity-m3`)**: Root `plugin.json`, `.agents/skills.json`, square `assets/logo.svg`, scoped `rules/AGENTS.md` (governs M3 tasks without imposing M3 on non-M3 projects), 7 sub-skills, and 4 read-only specialist sub-agents.
+- **Up to Date With 2026 M3 & M3 Expressive Specs**:
+  - **Color & States**: All 44 semantic color roles (including `primaryFixed*` / `secondaryFixed*` / `tertiaryFixed*`, `inverseSurface` / `inverseOnSurface` / `inversePrimary`, and `scrim`), 6 dynamic scheme variants (`tonal-spot`, `expressive`, `vibrant`, `neutral`, `monochrome`, `fidelity`), user-controlled **Standard / Medium / High contrast tiers**, and official **state-layer opacity tokens** (`0.08` hover, `0.10` focus/pressed, `0.16` dragged).
+  - **Typography & Shapes**: **30-style type scale** (15 Baseline + 15 Emphasized + script-height scaling), named corner scale (`None`–`Full`), **35-shape Material Shape Library**, and state-driven **shape morphing**.
+  - **Spring Physics Motion**: `MotionScheme.expressive()` vs. `MotionScheme.standard()` separating bouncy **Spatial springs** from critically damped (`damping = 1.0`) **Effects springs**.
+  - **Modern Components & Platforms**: `SplitButton`, **Connected Button Groups** (replacing legacy segmented buttons), `FloatingToolbar`, `FAB menu` (strictly from a standard FAB), `LoadingIndicator` (`< 5s` waits), wavy progress indicators, **Compose M3 1.5+** & **Compose Adaptive** (`currentWindowAdaptiveInfo()`, `NavigationSuiteScaffold`, `ListDetailPaneScaffold`, `SupportingPaneScaffold`), **Wear OS Material 3** (`androidx.wear.compose.material3`, `TransformingLazyColumn`, `EdgeButton`), **Flutter Material 3**, **Angular Material M3**, Tailwind CSS v4 `@theme` bindings, W3C DTCG tokens, deprecated Material 2 migration, and transparent `@material/web` maintenance guidance.
+- **Zero-Dependency Pure-Python CLI (`scripts/agy-m3`)**:
+  - `agy-m3 contrast` — exact WCAG 2.2 luminance contrast (with alpha compositing) for `#HEX`, `rgb()`/`rgba()`, `hsl()`, `oklch()`, CSS named colors, and Compose `0xAARRGGBB`, plus `--level aa|aa-large|aaa` CI gating.
+  - `agy-m3 tokens` — OKLCH perceptual 44-role M3 token generator across **6 dynamic scheme variants** and **7 export formats** (`css`, `compose`, `tailwind`, `dtcg`, `angular`, `flutter`, `json`) across light, dark, and Standard / Medium / High contrast tiers with deterministic contrast verification.
+  - `agy-m3 preview` — standalone offline HTML visual token specimen with interactive Light/Dark and Standard/Medium/High toggles, live WCAG badges, state layers, 30-style type table, corner scale, and spring physics.
+  - `agy-m3 audit` — balanced-parser static linter for Jetpack Compose, Wear OS, Web, Angular Material, Flutter, and build manifests (`build.gradle(.kts)`, `libs.versions.toml`, `package.json`, `pubspec.yaml`) with `text`, `json`, **OASIS SARIF v2.1.0** (`--format sarif`), and **Markdown** (`--format md`) reports, `.m3auditignore`, and inline `m3-audit-ignore` suppressions.
+  - `agy-m3 doctor` — verifies runtime, manifest, skills, sub-agents, references, and rule budgets.
+- **Parallel Multi-Agent Audits & 8-Category Release Gate**: Fans out across `m3-architect`, `m3-tokens`, `m3-a11y`, and `m3-auditor` via `run_workflow` or `invoke_subagent`. Any `0` in **component semantics**, **states & feedback**, or **accessibility** blocks approval.
 
-> **Core idea:** Material Design 3 is a semantic, adaptive, accessible design system—not a rounded-card aesthetic.
-
-------------------------------------------------------------------------
-
-## Explore
-
-[**Why it exists**](#why-this-exists) · [**Coverage**](#what-the-skill-covers) · [**Architecture**](#repository-structure) · [**Install options**](#installation) · [**Examples**](#example-tasks) · [**Tests**](#testing-and-regression-checks) · [**Contributing**](#contributing)
-
-------------------------------------------------------------------------
-
-## Why this exists
-
-Material Design 3 is easy to imitate visually and surprisingly easy to apply incorrectly.
-
-A UI can look “Material” while still using the wrong component semantics, weak hierarchy, arbitrary colors, inaccessible controls, broken responsive behavior, excessive cards, or decorative motion that does not communicate anything.
-
-This skill is designed to prevent that.
-
-Instead of telling an agent to simply *“make this look like Material Design 3,”* give it a reusable system that defines **how M3 decisions should actually be made**.
-
-``` text
-User goal
-   ↓
-Information architecture
-   ↓
-Hierarchy
-   ↓
-Adaptive layout
-   ↓
-Semantic tokens
-   ↓
-Components
-   ↓
-States & interaction
-   ↓
-Motion
-   ↓
-Accessibility
-   ↓
-Visual expression
-```
-
-------------------------------------------------------------------------
-
-## What the skill covers
-
-### Material 3 foundations
-
-- Semantic color roles and surface hierarchy
-- Material typography roles
-- Shape systems and reusable shape tokens
-- Elevation and tonal surface relationships
-- Spacing and alignment
-- Design tokens
-- Light and dark theme behavior
-- Dynamic color considerations
-
-### Component selection
-
-The skill teaches agents to choose components by **purpose and behavior**, not by appearance.
-
-Coverage includes:
-
-- Filled, tonal, elevated, outlined, and text buttons
-- Icon buttons
-- FAB and Extended FAB
-- Split buttons and button groups
-- Cards
-- Lists
-- Dividers
-- Badges
-- Carousels
-- Chips
-- Checkboxes
-- Radio buttons
-- Switches
-- Segmented buttons
-- Navigation bars
-- Navigation rails
-- Navigation drawers
-- Top and bottom app bars
-- Tabs
-- Text fields
-- Search
-- Menus
-- Sliders
-- Date and time pickers
-- Dialogs
-- Bottom sheets
-- Snackbars
-- Tooltips
-- Progress and loading indicators
-
-### Adaptive UI
-
-The skill treats responsiveness as a structural design problem rather than simply scaling a mobile screen.
-
-It covers:
-
-| Width class | Available width |
-|-------------|----------------:|
-| Compact     |       `< 600dp` |
-| Medium      |     `600–839dp` |
-| Expanded    |    `840–1199dp` |
-| Large       |   `1200–1599dp` |
-| Extra large |      `≥ 1600dp` |
-
-It also guides agents through list-detail layouts, supporting panes, feeds, adaptive navigation, resizable windows, tablets, foldables, desktop-sized layouts, safe areas, and edge-to-edge interfaces.
-
-### Accessibility
-
-Accessibility is treated as a release requirement.
-
-The rules include:
-
-- `48dp × 48dp` minimum Android-oriented touch targets
-- Text and UI contrast requirements
-- Visible and logical focus
-- Keyboard support
-- Accessible names for icon-only controls
-- Screen-reader semantics
-- Text scaling
-- Localization resilience
-- Reduced-motion support
-- Error recovery
-- Non-color state communication
-
-### Material 3 Expressive
-
-M3 Expressive is supported as an **optional layer**, not a license to make every screen visually loud.
-
-The skill guides agents in the intentional use of:
-
-- Color
-- Shape
-- Size
-- Motion
-- Containment
-- Typography
-- Shape morphing
-- Expressive hierarchy
-- Emphasized actions
-- Selective visual moments
-
-The core rule is simple:
-
-> **Expression must improve hierarchy, usability, recognition, or emotional clarity.**
-
-------------------------------------------------------------------------
-
-## The anti-“fake Material” rules
-
-This skill explicitly rejects common shortcuts that produce interfaces which only *look* vaguely Material.
-
-``` text
-DON'T:
-✗ Put every section inside a rounded card
-✗ Turn every control into a pill
-✗ Use the primary color everywhere
-✗ Add shadows to every container
-✗ Use chips as generic buttons
-✗ Use tabs as unrelated top-level navigation
-✗ Add multiple competing FABs
-✗ Treat gradients as a shortcut to “Material”
-✗ Stretch a phone layout across desktop widths
-✗ Animate elements purely for spectacle
-✗ Ignore focus, keyboard, text scaling, or reduced motion
-
-DO:
-✓ Start from the user's task
-✓ Establish information hierarchy first
-✓ Use semantic design tokens
-✓ Select components by behavior
-✓ Design all important states
-✓ Adapt structure to available window size
-✓ Preserve accessibility
-✓ Use expression selectively
-```
-
-------------------------------------------------------------------------
-
-## Repository structure
-
-``` text
-.
-├── SKILL.md
-├── skill-files.txt
-├── references/
-│   ├── accessibility.md
-│   ├── adaptive-design.md
-│   ├── anti-patterns.md
-│   ├── color-system.md
-│   ├── component-selection.md
-│   ├── feedback-and-overlays.md
-│   ├── forms-and-input.md
-│   ├── m3-expressive.md
-│   ├── motion.md
-│   ├── navigation.md
-│   ├── shape-and-elevation.md
-│   ├── spacing-and-layout.md
-│   └── typography.md
-├── tests/
-│   ├── cases/
-│   └── validate_skill.py
-├── install.sh
-├── install.ps1
-├── uninstall.sh
-├── uninstall.ps1
-├── CHANGELOG.md
-├── CONTRIBUTING.md
-├── LICENSE
-└── .github/
-```
-
-### Progressive disclosure
-
-`SKILL.md` is intentionally the **decision engine**, not a giant Material 3 textbook.
-
-It routes the agent to focused files under `references/` only when a task needs them. A navigation task can load navigation guidance; a form can load form and accessibility guidance; M3 Expressive guidance is loaded only when expression is relevant.
-
-This reduces unnecessary context while keeping detailed rules available on demand.
-
-`skill-files.txt` defines the portable skill package. The cross-agent installers copy `SKILL.md` plus every referenced package file to the selected host.
+---
 
 ## Installation
 
-The fastest install commands are shown at the top of this README. The options below cover selective installation, upgrades, symlinks, and uninstalling.
+### Requirements
 
-By default, the universal installer places the skill in the global skill location for every supported host. This avoids false negatives when an IDE is installed without its CLI on `PATH`.
+- **Google Antigravity** (App, IDE, or `agy` CLI)
+- **Python 3.10+** (standard library only; zero external `pip` packages required)
+- **Git** (for remote clone installation)
 
-The installer is filesystem-only. It does **not** install, configure, authenticate, or launch any AI agent.
+### Option 1: Clone and install via `install.sh` / `install.ps1` (Recommended)
 
-> **Security note:** Piping a remote script directly into a shell is convenient, but review the script first when that matters for your environment. The clone-and-run method below is easier to inspect and pin to a specific commit or release.
+**Linux & macOS:**
 
-### Supported agents
-
-| Agent              | Global installation used by this project                          |
-|--------------------|-------------------------------------------------------------------|
-| Claude Code        | `~/.claude/skills/material-design-3-ui/`                          |
-| OpenAI Codex       | `~/.agents/skills/material-design-3-ui/`                          |
-| Google Antigravity | `~/.gemini/config/skills/material-design-3-ui/`                   |
-| Kiro               | `~/.kiro/skills/material-design-3-ui/`                            |
-| OpenCode           | `~/.config/opencode/skills/material-design-3-ui/`                 |
-| Hermes Agent       | `~/.hermes/skills/material-design-3-ui/`                          |
-| OpenClaw           | `${OPENCLAW_STATE_DIR:-~/.openclaw}/skills/material-design-3-ui/` |
-
-Every destination receives the same portable skill package: `SKILL.md` plus its progressive-disclosure `references/` files.
-
-### Clone and install
-
-``` bash
-git clone https://github.com/skydashnet/material-design-3-ui-skill.git
-cd material-design-3-ui-skill
-./install.sh
+```bash
+git clone --depth 1 https://github.com/webdotpulse/material-design-3-ui-skill.git
+bash material-design-3-ui-skill/install.sh
 ```
 
-Windows:
+**Windows (PowerShell):**
 
-``` powershell
-git clone https://github.com/skydashnet/material-design-3-ui-skill.git
-cd material-design-3-ui-skill
-.\install.ps1
+```powershell
+git clone --depth 1 https://github.com/webdotpulse/material-design-3-ui-skill.git
+powershell -ExecutionPolicy Bypass -File material-design-3-ui-skill\install.ps1
 ```
 
-### Install only detected agents
+**One-line remote install** (once tag `v2.0.0` is published; override with `AGY_M3_TAG=main` for branch HEAD):
 
-``` bash
-./install.sh --detect
+```bash
+curl -fsSL https://raw.githubusercontent.com/webdotpulse/material-design-3-ui-skill/main/install.sh | bash
 ```
 
-``` powershell
-.\install.ps1 -Detect
+```powershell
+irm https://raw.githubusercontent.com/webdotpulse/material-design-3-ui-skill/main/install.ps1 | iex
 ```
 
-Detection checks the relevant CLI when available and the host’s existing configuration directory. Universal mode remains the default because it is more reliable for GUI-only installations.
+**Contributor symlink mode (local clone):**
 
-### Install for selected agents
-
-``` bash
-./install.sh --agent claude --agent codex --agent antigravity
+```bash
+bash install.sh --link
 ```
 
-``` powershell
-.\install.ps1 -Agent claude,codex,antigravity
+```powershell
+powershell -ExecutionPolicy Bypass -File install.ps1 -Link
 ```
 
-Supported names: `claude`, `codex`, `antigravity`, `kiro`, `opencode`, `hermes`, `openclaw`.
+This installs the plugin bundle into `~/.gemini/config/plugins/antigravity-m3`, runs `agy-m3 doctor`, and validates it via `agy plugin validate` when the `agy` CLI is available.
 
-> **Upgrading from v1.0:** v1.1 installs a multi-file skill package instead of only `SKILL.md`. If an older installation already exists, run the installer with `--force` / `-Force` after reviewing any local edits.
+### Option 2: Install via Antigravity CLI (`agy`)
 
-### Updating an existing installation
-
-The installer never silently overwrites a different existing skill directory. Re-run with force after reviewing local changes.
-
-``` bash
-./install.sh --force
+```bash
+agy plugin install /path/to/material-design-3-ui-skill
+~/.gemini/config/plugins/antigravity-m3/scripts/agy-m3 doctor
 ```
-
-``` powershell
-.\install.ps1 -Force
-```
-
-If an existing copied installation has identical package files, the installer reports it as up to date. Changes to any reference require `--force` / `-Force` to replace it. Switching from a symlink to a copy also requires force, even when the files match.
-
-### Symlink mode for contributors
-
-When working from a clone, link each host directly to the repository instead of copying the skill:
-
-``` bash
-./install.sh --link
-```
-
-``` powershell
-.\install.ps1 -Link
-```
-
-Windows symbolic links may require Developer Mode or appropriate privileges.
 
 ### Uninstall
 
-``` bash
-./uninstall.sh
+```bash
+bash uninstall.sh
 ```
 
-``` powershell
-.\uninstall.ps1
+```powershell
+powershell -ExecutionPolicy Bypass -File uninstall.ps1
 ```
 
-The uninstaller only removes the `material-design-3-ui` skill directories at the supported global destinations.
+Or manage the plugin directly inside Google Antigravity at `customization://antigravity-m3`.
 
-------------------------------------------------------------------------
+---
 
-## Example tasks
+## Quick Start Commands
 
-Once the skill is loaded, requests can stay focused on the actual product:
+| Command | Skill / Tool | Purpose |
+| :--- | :--- | :--- |
+| `/m3` | `m3` | Main Material Design 3 orchestrator hub and end-to-end decision engine |
+| `/m3 design` | `m3-design` | Screen & flow design, semantic component selection, states, spring motion & optional M3 Expressive |
+| `/m3 audit` | `m3-audit` + `agy-m3 audit` | Static Compose/Wear/Web/Angular/Flutter linting (`text`/`json`/`sarif`/`md`) + parallel multi-agent review, optional live verification & 8-category Self-Audit |
+| `/m3 tokens` | `m3-tokens` + `agy-m3 tokens` / `preview` | 44-role colors (6 variants, 3 contrast tiers), 30-style typography, shape, 7 formats, WCAG math & offline HTML preview |
+| `/m3 adaptive` | `m3-adaptive` | Window size classes (`Compact` through `Extra large`), Compose Adaptive scaffolds, navigation, Wear OS & insets |
+| `/m3 handoff` | `m3-handoff` | Reproducible 9-section developer & Figma handoff specs (Compose M3 1.5+, Adaptive, Wear OS, Flutter, Angular, Web) |
+| `/m3 migrate` | `m3-migrate` + `agy-m3 audit` | Staged Material 2 -> Material 3 & Expressive migration across Compose, Wear OS, MDC-Web, Angular, and Flutter |
+| `/m3 doctor` | `agy-m3 doctor` | Verify Python runtime, plugin manifest, skills, sub-agents, references & rules |
 
-``` text
-Redesign this dashboard using Material Design 3.
+### Direct CLI Usage (`agy-m3`)
 
-Audit this mobile screen for incorrect M3 component usage.
+```bash
+# Check plugin health
+~/.gemini/config/plugins/antigravity-m3/scripts/agy-m3 doctor
 
-Create an adaptive M3 layout for compact, medium, and expanded widths.
+# Deterministically verify any foreground/background contrast pair (supports alpha compositing)
+~/.gemini/config/plugins/antigravity-m3/scripts/agy-m3 contrast --fg "rgba(0,0,0,0.65)" --bg "#FFFFFF" --level aa
 
-Convert this design system to semantic Material 3 color roles.
+# Generate contrast-verified 44-role M3 semantic tokens (css | compose | tailwind | dtcg | angular | flutter | json)
+~/.gemini/config/plugins/antigravity-m3/scripts/agy-m3 tokens --seed "#006874" --variant tonal-spot --format css --out m3-tokens.css
+~/.gemini/config/plugins/antigravity-m3/scripts/agy-m3 tokens --seed "#006874" --variant expressive --format compose --contrast high
+~/.gemini/config/plugins/antigravity-m3/scripts/agy-m3 tokens --seed "#006874" --format dtcg --out m3.tokens.json
+~/.gemini/config/plugins/antigravity-m3/scripts/agy-m3 tokens --seed "#006874" --format tailwind --out m3-tailwind.css
 
-Review this settings screen for accessibility and hierarchy problems.
+# Generate a standalone offline HTML token specimen
+~/.gemini/config/plugins/antigravity-m3/scripts/agy-m3 preview --seed "#006874" --variant expressive --out m3-preview.html
 
-Use Material 3 Expressive, but keep the interface suitable for a productivity app.
-
-Create a developer handoff for this screen using semantic M3 tokens and exact component variants.
+# Statically audit a Compose, Wear OS, Web, Angular, or Flutter codebase (text | json | sarif | md)
+~/.gemini/config/plugins/antigravity-m3/scripts/agy-m3 audit . --format sarif --out m3-audit.sarif
+~/.gemini/config/plugins/antigravity-m3/scripts/agy-m3 audit . --format md --out M3_AUDIT.md
 ```
 
-The agent should then apply the rules from `SKILL.md` instead of relying on a vague visual interpretation of Material Design.
+### Specialist Sub-Agents
 
-------------------------------------------------------------------------
+| Sub-Agent | Responsibility |
+| :--- | :--- |
+| `m3-architect` | Information architecture, adaptive window size classes, Compose Adaptive scaffolds, navigation & component semantics |
+| `m3-tokens` | 44-role colors, contrast tiers, state layers, 30-style type, corner/35-shape scale, springs & deterministic contrast |
+| `m3-a11y` | 10-point accessibility release-gate specialist (targets, contrast, focus/keyboard, names, scaling, RTL, reduced motion) |
+| `m3-auditor` | `agy-m3 audit`, fake-Material & legacy M2 anti-pattern auditor, expressive restraint & strict 8-category scorer |
 
-## Testing and regression checks
+---
 
-The repository includes both static validation and behavioral evaluation fixtures.
+## Architecture
 
-Run the static validator:
-
-``` bash
-python tests/validate_skill.py
+```text
+.
+├── plugin.json                        # Native Google Antigravity plugin manifest (v2.0.0)
+├── AGENTS.md                          # Contributor & repository agent instructions
+├── CITATION.cff                       # Citation metadata
+├── SECURITY.md                        # Security & disclosure policy
+├── .agents/
+│   └── skills.json                    # Local workspace skill discovery
+├── assets/
+│   └── logo.svg                       # Square 128x128 plugin icon
+├── rules/
+│   └── AGENTS.md                      # Scoped always-on plugin rule
+├── scripts/                           # Zero-dependency pure-Python 3.10+ M3 CLI
+│   ├── agy-m3                         # POSIX Bash launcher
+│   ├── agy-m3.cmd                     # Windows pure-ASCII batch launcher
+│   ├── m3_cli.py                      # Unified CLI (doctor, contrast, tokens, preview, audit)
+│   ├── m3_tokens.py                   # OKLCH 44-role token engine (6 variants, 7 formats) & WCAG 2.2 math
+│   ├── m3_preview.py                  # Offline standalone HTML token & contrast visual specimen
+│   └── m3_audit.py                    # Static Compose/Wear/Web/Angular/Flutter auditor + SARIF/MD
+├── skills/
+│   ├── m3/
+│   │   ├── SKILL.md                   # Orchestrator hub & core M3 decision engine
+│   │   └── references/                # 16 progressive-disclosure 2026 M3 reference guides
+│   ├── m3-design/SKILL.md
+│   ├── m3-audit/SKILL.md
+│   ├── m3-tokens/SKILL.md
+│   ├── m3-adaptive/SKILL.md
+│   ├── m3-handoff/SKILL.md
+│   └── m3-migrate/SKILL.md
+├── agents/
+│   ├── m3-architect.md
+│   ├── m3-tokens.md
+│   ├── m3-a11y.md
+│   └── m3-auditor.md
+├── tests/
+│   ├── validate_plugin.py             # Schema, link, count, guardrail, fixture & CLI test suite
+│   ├── fixtures/                      # Golden Compose, Wear, Web, Angular & Flutter audit fixtures
+│   └── cases/                         # 11 behavioral evaluation fixtures
+├── install.sh / uninstall.sh          # Linux / macOS plugin installer & uninstaller
+└── install.ps1 / uninstall.ps1        # Windows pure-ASCII PowerShell installer & uninstaller
 ```
 
-It checks the skill frontmatter, reference routing, package manifest, installer coverage, repository guardrails, and evaluation fixtures.
+---
 
-`tests/cases/` contains behavioral scenarios for settings, dashboards, adaptive navigation, form validation, M3 Expressive restraint, and fake-Material audits. These cases are designed to catch regressions in **agent decisions**, not merely Markdown formatting.
+## Testing & validation
 
-GitHub Actions runs the static validator and Bash syntax checks on pushes and pull requests.
-
-------------------------------------------------------------------------
-
-## Design philosophy
-
-### Semantics before styling
-
-A component is selected because its behavior matches the task—not because it has the desired shape.
-
-### Tokens before literals
-
-Prefer:
-
-``` text
-surface
-onSurface
-primary
-onPrimary
-surfaceContainer
-outlineVariant
-errorContainer
+```bash
+python3 tests/validate_plugin.py
+./scripts/agy-m3 doctor
+agy plugin validate .
+bash -n install.sh uninstall.sh scripts/agy-m3
 ```
 
-over scattered values such as:
+`tests/validate_plugin.py` checks `plugin.json` schema compliance, skill/agent/reference/script counts across `plugin.json`, `README.md`, and disk, version triangulation (`plugin.json`, `CITATION.cff`, all `skills/*/SKILL.md`, `install.sh`, `install.ps1`, `CHANGELOG.md`), every cross-skill and sub-agent reference link, core M3 guardrails, Python 3.10 AST compatibility, rule budgets, pure-ASCII Windows scripts, zero symlinks, realistic multi-platform golden audit fixtures (`tests/fixtures/`), and functional unit tests covering `agy-m3 contrast` (incl. alpha compositing), 44-role token generation across all 6 variants × 3 contrast tiers × 7 export formats, offline HTML preview generation, and SARIF/Markdown static auditing.
 
-``` text
-#FFFFFF
-#6750A4
-23px radius
-18px shadow blur
-```
-
-Literal values can still exist inside a project’s token implementation, but screens should depend on **semantic roles**.
-
-### Hierarchy before decoration
-
-Spacing, typography, containment, color, shape, and size should communicate importance before decorative effects are introduced.
-
-### Adaptive, not stretched
-
-A wider window should improve context or productivity. It should not simply produce a wider phone screen.
-
-### Accessible by default
-
-Contrast, focus, touch targets, semantics, text scaling, keyboard input, localization, and reduced motion are part of the design—not cleanup work after the design is finished.
-
-### Expressive with restraint
-
-M3 Expressive works best when important moments receive stronger emphasis and routine content remains calm enough to scan.
-
-------------------------------------------------------------------------
-
-## Workflow encoded in `SKILL.md`
-
-``` text
-1. Understand the product and platform
-2. Establish information architecture
-3. Define the primary task and hierarchy
-4. Choose the adaptive layout
-5. Build the semantic theme
-6. Select the correct M3 components
-7. Define interaction and system states
-8. Apply accessibility requirements
-9. Add meaningful motion
-10. Apply M3 Expressive treatment when appropriate
-11. Review against anti-patterns
-12. Produce implementation-ready handoff
-```
-
-This ordering matters. Styling is intentionally not the first step.
-
-------------------------------------------------------------------------
-
-## Review contract
-
-Before approving a UI, the skill asks the agent to evaluate:
-
-| Area          | What should be verified                                             |
-|---------------|---------------------------------------------------------------------|
-| Structure     | Primary task, grouping, hierarchy, navigation vs. actions           |
-| Theme         | Semantic colors, typography, shapes, elevation, dark theme          |
-| Components    | Correct M3 semantics and variants                                   |
-| States        | Loading, empty, error, disabled, selected, pressed, focus, hover    |
-| Adaptive      | Compact through large-window behavior                               |
-| Accessibility | Targets, contrast, focus, labels, scaling, reduced motion           |
-| Expressive    | Whether expression improves the experience rather than adding noise |
-
-This makes the skill useful not only for generating UI, but also for **design reviews and audits**.
-
-------------------------------------------------------------------------
-
-## Intended use
-
-This repository is useful for:
-
-- UI/UX design agents
-- AI coding agents
-- Product design workflows
-- Design-system generation
-- Material 3 UI reviews
-- Accessibility reviews
-- Figma-oriented design specifications
-- Android and Jetpack Compose planning
-- Web interfaces inspired by Material 3 semantics
-- Responsive and adaptive UI planning
-- Designer-to-developer handoff
-
-It is especially useful when an agent would otherwise receive a vague instruction such as *“use Material Design 3.”*
-
-------------------------------------------------------------------------
-
-## Platform notes
-
-The design guidance is intentionally broader than a single implementation framework.
-
-For Android and Jetpack Compose, the skill favors current `androidx.compose.material3` guidance, semantic theme roles, adaptive layouts, edge-to-edge behavior, and stable APIs for production unless experimental dependencies are explicitly acceptable.
-
-For web and other platforms, the goal is to preserve M3 semantics, hierarchy, tokens, interaction logic, and accessibility without blindly reproducing Android-specific implementation details.
-
-Library/API availability changes over time. `SKILL.md` therefore instructs agents to verify current official documentation before asserting exact dependency versions or the availability of newer M3 Expressive APIs.
-
-------------------------------------------------------------------------
+---
 
 ## Source of truth
 
-This project is based on official Material Design and Android guidance.
+This plugin is grounded in official Material Design and Android documentation:
 
 - [Material Design 3](https://m3.material.io/)
 - [Material 3 Components](https://m3.material.io/components)
 - [Material 3 Color Roles](https://m3.material.io/styles/color/roles)
 - [Material 3 Typography](https://m3.material.io/styles/typography/overview)
+- [Material 3 Motion & Spring Physics](https://m3.material.io/styles/motion/overview)
 - [Material Design Tokens](https://m3.material.io/foundations/design-tokens/overview)
 - [Material Usability & Accessibility](https://m3.material.io/foundations/usability)
 - [Material 3 Expressive](https://m3.material.io/blog/building-with-m3-expressive)
-- [Google Design research on M3 Expressive](https://design.google/library/expressive-material-design-google-research)
 - [Material 3 in Jetpack Compose](https://developer.android.com/develop/ui/compose/designsystems/material3)
 - [Adaptive Window Size Classes](https://developer.android.com/develop/adaptive-apps/guides/use-window-size-classes)
 - [Canonical Adaptive Layouts](https://developer.android.com/develop/adaptive-apps/guides/canonical-layouts)
-- [Android Accessibility](https://developer.android.com/design/ui/mobile/guides/foundations/accessibility)
 
-When this repository and the current official specification disagree, **the current official specification wins**.
+When this plugin and the current official specification disagree, **the current official specification wins**.
 
-------------------------------------------------------------------------
+---
 
-## Contributing
+## License & Disclaimer
 
-Contributions that improve accuracy, component coverage, accessibility, adaptive behavior, implementation guidance, or compatibility with newer Material 3 guidance are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md) before opening a pull request.
+Released under the [MIT License](LICENSE). See [SECURITY.md](SECURITY.md) for security policy and [CONTRIBUTING.md](CONTRIBUTING.md) for contribution guidelines. Maintained by **[webdotpulse](https://github.com/webdotpulse)** for Google Antigravity.
 
-When proposing a rule change:
-
-1.  Prefer official Material Design or Android documentation as evidence.
-2.  Separate design guidance from framework-specific API availability.
-3.  Avoid introducing Material 2 behavior as if it were Material 3.
-4.  Keep rules semantic and reusable rather than tied to one screenshot or product.
-5.  Preserve accessibility requirements.
-6.  Explain why the change improves correctness or practical agent behavior.
-
-------------------------------------------------------------------------
-
-## License
-
-Released under the [MIT License](LICENSE).
-
-You may use, copy, modify, merge, publish, and distribute this project under the terms of the license.
-
-------------------------------------------------------------------------
-
-## Disclaimer
-
-This is an **unofficial community project** and is not affiliated with, endorsed by, or sponsored by Google.
-
-Material Design, Material You, Android, and related names are trademarks or products of their respective owners. Official Google documentation remains the source of truth.
-
-------------------------------------------------------------------------
-
-## Make AI-generated Material UI actually behave like Material
-
-If this skill helps your workflow, consider starring the repository and contributing improvements as Material Design 3 continues to evolve.
-
-**Design the system—not just the screenshot.**
+This is an **unofficial community project** and is not affiliated with, endorsed by, or sponsored by Google. Material Design, Material You, Android, and related names are trademarks of their respective owners.

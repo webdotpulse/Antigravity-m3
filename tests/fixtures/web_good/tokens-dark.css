@@ -1,0 +1,15 @@
+/* Split dark token sheet + project-level reduced-motion fallback */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --md-sys-color-primary: #4FD8EB;
+    --md-sys-color-on-primary: #00363D;
+    --md-sys-color-surface: #0E1415;
+    --md-sys-color-on-surface: #DEE3E5;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    transition-duration: 0.01ms !important;
+  }
+}

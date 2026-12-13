@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" fill="none">
+  <defs>
+    <linearGradient id="m3SurfaceBg" x1="14" y1="14" x2="114" y2="114" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#21005D"/>
+      <stop offset="55%" stop-color="#381E72"/>
+      <stop offset="100%" stop-color="#4F378B"/>
+    </linearGradient>
+    <linearGradient id="m3PrimaryTone" x1="28" y1="28" x2="98" y2="98" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#EADDFF"/>
+      <stop offset="55%" stop-color="#D0BCFF"/>
+      <stop offset="100%" stop-color="#B69DF8"/>
+    </linearGradient>
+    <linearGradient id="m3TertiaryTone" x1="56" y1="54" x2="100" y2="100" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFD8E4"/>
+      <stop offset="100%" stop-color="#EFB8C8"/>
+    </linearGradient>
+  </defs>
+  <!-- Outer tonal container with ~11% transparent margin for clean light/dark rendering -->
+  <rect x="14" y="14" width="100" height="100" rx="28" fill="url(#m3SurfaceBg)" stroke="#D0BCFF" stroke-opacity="0.45" stroke-width="2"/>
+  <!-- M3 geometric system motif: layered shape family (circle, rounded container, expressive pill, diamond) -->
+  <circle cx="46" cy="46" r="16" fill="url(#m3PrimaryTone)"/>
+  <rect x="68" y="30" width="30" height="32" rx="10" fill="#6750A4" stroke="#EADDFF" stroke-width="3"/>
+  <rect x="30" y="70" width="44" height="24" rx="12" fill="url(#m3TertiaryTone)"/>
+  <path d="M85 68L98 81L85 94L72 81Z" fill="#7D5260" stroke="#FFD8E4" stroke-width="3" stroke-linejoin="round"/>
+  <!-- Crisp M3 inner anchor dot -->
+  <circle cx="46" cy="46" r="5" fill="#21005D"/>
+  <circle cx="43" cy="82" r="4" fill="#31111D"/>
+  <rect x="52" y="78" width="14" height="8" rx="4" fill="#31111D"/>
+</svg>

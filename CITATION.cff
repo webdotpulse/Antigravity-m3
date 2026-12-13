@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+title: "Antigravity M3: Native Material Design 3 Plugin for Google Antigravity"
+message: "If you use this plugin or its Material Design 3 evaluation suite in your work, please cite it as below."
+type: software
+version: 2.0.0
+date-released: "2026-12-13"
+license: MIT
+repository-code: "https://github.com/webdotpulse/material-design-3-ui-skill"
+url: "https://github.com/webdotpulse/material-design-3-ui-skill"
+authors:
+  - name: "webdotpulse"
+  - name: "Material Design 3 UI Skill contributors"
+keywords:
+  - material-design-3
+  - material-you
+  - material-3-expressive
+  - google-antigravity
+  - ui-ux
+  - accessibility
+  - jetpack-compose

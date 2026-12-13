@@ -1,23 +1,24 @@
+# Antigravity M3 Uninstaller for Windows (Google Antigravity Native Plugin)
+# Pure ASCII PowerShell script for PowerShell 5.1 and pwsh.
+
 $ErrorActionPreference = "Stop"
-$SkillId = "material-design-3-ui"
-$HomeDir = [Environment]::GetFolderPath("UserProfile")
-$OpenClawRoot = if ($env:OPENCLAW_STATE_DIR) { $env:OPENCLAW_STATE_DIR } else { Join-Path $HomeDir ".openclaw" }
 
-$destinations = @(
-    (Join-Path $HomeDir ".claude\skills\$SkillId"),
-    (Join-Path $HomeDir ".agents\skills\$SkillId"),
-    (Join-Path $HomeDir ".gemini\config\skills\$SkillId"),
-    (Join-Path $HomeDir ".kiro\skills\$SkillId"),
-    (Join-Path $HomeDir ".config\opencode\skills\$SkillId"),
-    (Join-Path $HomeDir ".hermes\skills\$SkillId"),
-    (Join-Path $OpenClawRoot "skills\$SkillId")
-)
+$PluginDir = Join-Path $env:USERPROFILE ".gemini\config\plugins\antigravity-m3"
 
-Write-Host "Removing Material Design 3 UI Skill..."
-foreach ($dest in $destinations) {
-    if (Test-Path -LiteralPath $dest) {
-        Remove-Item -LiteralPath $dest -Recurse -Force
-        Write-Host "  removed $dest"
-    }
+Write-Host "=> Uninstalling Antigravity M3..." -ForegroundColor Yellow
+
+if (-not (Test-Path -LiteralPath $PluginDir)) {
+    Write-Host "   Nothing to remove. Antigravity M3 is not installed at $PluginDir." -ForegroundColor Gray
+    exit 0
 }
-Write-Host "Done."
+
+$existing = Get-Item -LiteralPath $PluginDir -Force
+if ($existing.Attributes -band [IO.FileAttributes]::ReparsePoint) {
+    # Remove symlink/junction directly without recursing into the linked target checkout
+    Remove-Item -LiteralPath $PluginDir -Force
+} else {
+    Remove-Item -LiteralPath $PluginDir -Recurse -Force
+}
+
+Write-Host "   Removed: $PluginDir" -ForegroundColor Gray
+Write-Host "[+] Antigravity M3 uninstalled." -ForegroundColor Green
